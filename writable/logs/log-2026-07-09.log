@@ -1,0 +1,37 @@
+ERROR - 2026-07-09 19:36:50 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'NOT NULL,
+	`prenom` VARCHAR NOT NULL,
+	`email` VARCHAR NOT NULL UNIQUE,
+	`mot_de' at line 3 in C:\laragon\www\Gestion_chambre\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\Gestion_chambre\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `c...', 0)
+#1 C:\laragon\www\Gestion_chambre\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `c...')
+#2 C:\laragon\www\Gestion_chambre\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `c...')
+#3 C:\laragon\www\Gestion_chambre\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `c...')
+#4 C:\laragon\www\Gestion_chambre\app\Database\Migrations\2026-07-09-183607_CreateClients.php(41): CodeIgniter\Database\Forge->createTable('clients')
+#5 C:\laragon\www\Gestion_chambre\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateClients->up()
+#6 C:\laragon\www\Gestion_chambre\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\laragon\www\Gestion_chambre\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\laragon\www\Gestion_chambre\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\laragon\www\Gestion_chambre\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\laragon\www\Gestion_chambre\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\laragon\www\Gestion_chambre\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\laragon\www\Gestion_chambre\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2026-07-09 19:45:53 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'NOT NULL,
+	`email` VARCHAR(100) NOT NULL UNIQUE,
+	`mot_de_passe` VARCHAR(255) NO' at line 4 in C:\laragon\www\Gestion_chambre\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\Gestion_chambre\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `e...', 0)
+#1 C:\laragon\www\Gestion_chambre\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `e...')
+#2 C:\laragon\www\Gestion_chambre\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `e...')
+#3 C:\laragon\www\Gestion_chambre\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `e...')
+#4 C:\laragon\www\Gestion_chambre\app\Database\Migrations\2026-07-09-185113_CreateEmployes.php(41): CodeIgniter\Database\Forge->createTable('employes')
+#5 C:\laragon\www\Gestion_chambre\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateEmployes->up()
+#6 C:\laragon\www\Gestion_chambre\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\laragon\www\Gestion_chambre\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\laragon\www\Gestion_chambre\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\laragon\www\Gestion_chambre\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\laragon\www\Gestion_chambre\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\laragon\www\Gestion_chambre\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\laragon\www\Gestion_chambre\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
